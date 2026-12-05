@@ -1,0 +1,13 @@
+{
+  "name": "locum",
+  "version": "1.0.0",
+  "description": "用一句话操作自己的 Windows 电脑：读取界面控件，再点击、输入或执行命令。",
+  "author": {
+    "name": "顾俊辞"
+  },
+  "license": "MIT",
+  "keywords": ["windows", "desktop", "computer-use", "locum"],
+  "category": "效率工具",
+  "skills": "./skills/",
+  "mcpServers": "./workbuddy.mcp.json"
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "locum": {
+      "command": "python",
+      "args": ["-u", "mcp_server.py"],
+      "cwd": "${CODEBUDDY_PLUGIN_ROOT}",
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

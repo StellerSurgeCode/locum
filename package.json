@@ -1,0 +1,27 @@
+{
+  "name": "dsh-locum",
+  "version": "1.0.0",
+  "description": "在 DeepSeek Harness 里操作自己的 Windows 桌面。",
+  "type": "module",
+  "main": "dsh/index.js",
+  "files": [
+    "dsh",
+    "desktop.py",
+    "cli.py",
+    "mcp_server.py",
+    "requirements.txt",
+    "skills"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-tools": "*"
+  }
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=Phone control hub
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/phone-control
+EnvironmentFile=/opt/phone-control/.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/phone-control/.venv/bin/python server.py
+Restart=always
+RestartSec=2
+User=ubuntu
+
+[Install]
+WantedBy=multi-user.target

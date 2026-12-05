@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "locum": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-u", "mcp_server.py"],
+      "cwd": "${CURSOR_PLUGIN_ROOT}",
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

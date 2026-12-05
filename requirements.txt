@@ -1,0 +1,5 @@
+fastapi>=0.115
+uvicorn>=0.32
+openai>=1.50
+pillow>=10.4
+comtypes>=1.4.0

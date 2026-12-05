@@ -1,0 +1,18 @@
+{
+  "name": "locum",
+  "description": "Locum：用一句话操作自己的 Windows 电脑。",
+  "version": "1.0.0",
+  "owner": {
+    "name": "顾俊辞"
+  },
+  "plugins": [
+    {
+      "name": "locum",
+      "description": "用一句话操作自己的 Windows 电脑：读取界面控件，再点击、输入或执行命令。",
+      "version": "1.0.0",
+      "source": ".",
+      "license": "MIT",
+      "keywords": ["windows", "desktop", "computer-use"]
+    }
+  ]
+}
